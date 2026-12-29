@@ -1,0 +1,11 @@
+{
+  "cats": [
+    {"id": "ku", "name": "کوردی"},
+    {"id": "tr", "name": "تورکی"}
+  ],
+  "channels": [
+    {"name": "HALWEST", "cat": "ku", "url": "https://halwest-live.ai.studio/api/iptv/live.m3u8", "logo": ""},
+    {"name": "RAF TV", "cat": "ku", "url": "https://183.giatvcdn.com/ssh101/ssh101/raftv/playlist.m3u8", "logo": ""},
+    {"name": "AVA TV", "cat": "ku", "url": "http://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV.m3u8", "logo": ""}
+  ]
+}
